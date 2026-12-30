@@ -1,8 +1,6 @@
 __pycache__/
 *.pyc
 *.npy
-temp_auto_push.bat
 .dvc/
 env/
 .venv/.gitignore
-branch_structure.json
